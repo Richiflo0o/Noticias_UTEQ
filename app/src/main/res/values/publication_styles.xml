@@ -1,0 +1,22 @@
+<resources>
+    <style name="PublicationTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#282D28</item>
+    </style>
+    <style name="PublicationDate" parent="PublicationTitle">
+        <item name="android:drawableStart">@drawable/ic_calendario</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="PublicationLink" parent="PublicationDate">
+        <item name="android:drawableStart">@drawable/ic_enlace</item>
+        <item name="android:textColor">#454599</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+</resources>

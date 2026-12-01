@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Noticias UTEQ</string>
+    <string name="university">Universidad Técnica Estatal de Quevedo</string>
+    <string name="channel">UTEQ\nNoticias</string>
+    <string name="news">Noticias</string>
+    <string name="videos">Videos</string>
+    <string name="magazines">Revistas</string>
+    <string name="retry">Reintentar</string>
+    <string name="configuration">Configura SUPABASE_URL y una clave pública en SUPABASE_KEY en local.properties y vuelve a compilar.</string>
+    <string name="empty">Aún no hay publicaciones en esta sección.</string>
+    <string name="load_error">No se pudo cargar la lista. Comprueba tu conexión y el acceso de lectura a Supabase.</string>
+    <string name="link_error">No se pudo abrir este enlace.</string>
+    <string name="published">Publicado el: %1$s</string>
+    <string name="edition">Año: %1$s · Mes: %2$s</string>
+    <string name="no_title">Sin título</string>
+    <string name="play">Reproducir: %1$s</string>
+</resources>
